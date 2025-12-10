@@ -1,0 +1,30 @@
+﻿<Window x:Class="FACTOVA_WorldClock.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FACTOVA_WorldClock"
+        xmlns:controls="clr-namespace:FACTOVA_WorldClock.Controls"
+        mc:Ignorable="d"
+        Title="FACTOVA 세계 시계" Height="600" Width="1000"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <TabControl x:Name="MainTabControl" Margin="5">
+            <TabItem Header="아날로그 시계">
+                <controls:AnalogClockControl x:Name="AnalogClock"/>
+            </TabItem>
+            
+            <TabItem Header="디지털 시계">
+                <controls:DigitalClockControl x:Name="DigitalClock"/>
+            </TabItem>
+            
+            <TabItem Header="표준시 참조">
+                <controls:TimezoneReferenceControl x:Name="TimezoneReference"/>
+            </TabItem>
+            
+            <TabItem Header="설정">
+                <controls:SettingsControl x:Name="SettingsControl"/>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

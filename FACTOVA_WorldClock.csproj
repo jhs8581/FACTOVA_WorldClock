@@ -6,7 +6,30 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
+    
+    <!-- Version Information -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    
+    <!-- Application Information -->
+    <Company>FACTOVA</Company>
+    <Product>FACTOVA World Clock</Product>
+    <Description>A modern world clock application with support for multiple timezones</Description>
+    <Copyright>Copyright © 2024 FACTOVA</Copyright>
+    
+    <!-- Assembly Information -->
+    <AssemblyTitle>FACTOVA World Clock</AssemblyTitle>
+    <NeutralLanguage>en</NeutralLanguage>
+    
+    <!-- Application Icon (optional - add if you have an icon file) -->
+    <!-- <ApplicationIcon>icon.ico</ApplicationIcon> -->
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include=".github\workflows\build.yml" />
+    <None Include=".github\workflows\release.yml" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.0" />
